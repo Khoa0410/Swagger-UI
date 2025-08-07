@@ -3,8 +3,7 @@ window.onload = function() {
 
   // the following lines will be replaced by docker/configurator, when it runs in a docker-container
   window.ui = SwaggerUIBundle({
-    // url: "http://localhost:3001/api/swagger.yaml",
-    url: "https://daemicu.id.vn/api/swagger.yaml",
+    url: "",
     dom_id: '#swagger-ui',
     deepLinking: true,
     presets: [
